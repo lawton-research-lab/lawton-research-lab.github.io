@@ -26,7 +26,7 @@ author_profile: true
 
 ## Graduate Students
 
-*Our research team will be accepting two funded graduate students beginning as early as Spring semester 2027! Full details are on the [Opportunities](/opportunities/) page.*  
+*Our research team will be accepting one funded graduate student beginning in Fall semester 2027! Full details are on the [Opportunities](/opportunities/) page.*  
 
 <div class="team-profile">
 	<img src="{{ '/images/carlisle_headshot.jpeg' | prepend: base_path }}" alt="Olivena Carlisle" class="team-profile__photo">
@@ -39,6 +39,17 @@ author_profile: true
 	</div>
 </div>
 
+<div class="team-profile">
+	<img src="{{ '/images/ruiznunez_headshot.jpeg' | prepend: base_path }}" alt="Antonio Ruiz Núñez" class="team-profile__photo">
+	<div class="team-profile__details">
+		<h3>Antonio Ruiz Núñez</h3>
+		<p class="team-profile__role"><em>M.S. Student</em></p>
+		<p class="team-profile__affiliation">Department of Earth, Atmosphere and Environment<br>
+		Northern Illinois University</p>
+		<p>Antonio joined our research team in January 2027! His research interests include atmospheric waves, extreme precipitation events, numerical modeling, and tropical extremes.</p>
+	</div>
+</div>
+
 ---
 
 ## Undergraduate Researchers
@@ -46,6 +57,7 @@ author_profile: true
 *Undergraduate researchers interested in tropical weather and atmospheric science are welcome to inquire about research opportunities starting as soon as Spring 2027.*
 
 <div class="team-profile">
+	<img src="{{ '/images/laird_headshot.jpeg' | prepend: base_path }}" alt="David Laird" class="team-profile__photo">
 	<div class="team-profile__details">
 		<h3>David Laird</h3>
 		<p class="team-profile__role"><em>Undergraduate Researcher</em></p>
