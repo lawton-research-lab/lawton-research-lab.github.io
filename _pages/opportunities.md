@@ -11,6 +11,8 @@ author_profile: true
   <img src="{{ base_path }}/images/background_atlantic_grab.png" alt="GOES satellite view of tropical convection over the Atlantic, South America, and West Africa" style="width: 100%;">
 </figure>
 
+> **Before you email:** Dr. Lawton is receiving a high number of inquiries and will not be able to respond to all of them. Emails that are clearly written with AI will not be considered.
+
 ## Funded Graduate Position: Tropical Weather Modeling and Extremes
 
 ### *Northern Illinois University | Fall 2027*

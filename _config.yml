@@ -30,7 +30,7 @@ author:
   location         : "DeKalb, IL"
   employer         : "Northern Illinois University"
   uri              : # URL - omitted; the site itself is the author's website
-  email            : "qlawton@niu.edu" 
+  email            : # omitted from sidebar to limit spam; contact info is on /opportunities/
 
   # Academic websites
   academia         : # URL
@@ -230,7 +230,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false # template placeholders only; set to true to use
     permalink: /:collection/:path/
   # talks:
   #   output: true
